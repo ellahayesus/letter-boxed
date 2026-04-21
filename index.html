@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Letter Boxed Puzzle Guide</title>
+
+<style>
+  *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  body{
+    background:#0f172a;
+    color:#e2e8f0;
+    line-height:1.7;
+  }
+
+  header{
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+    padding:40px 20px;
+    text-align:center;
+  }
+
+  header h1{
+    font-size:2.5rem;
+    margin-bottom:10px;
+  }
+
+  header p{
+    opacity:0.9;
+  }
+
+  .container{
+    max-width:900px;
+    margin:auto;
+    padding:30px 20px;
+  }
+
+  h2{
+    color:#60a5fa;
+    margin-top:25px;
+    margin-bottom:10px;
+  }
+
+  p{
+    margin-bottom:15px;
+    font-size:1rem;
+  }
+
+  .box{
+    background:#1e293b;
+    padding:20px;
+    border-radius:12px;
+    margin:20px 0;
+    border-left:4px solid #3b82f6;
+  }
+
+  a{
+    color:#38bdf8;
+    text-decoration:none;
+    font-weight:bold;
+  }
+
+  a:hover{
+    text-decoration:underline;
+  }
+
+  .btn{
+    display:inline-block;
+    padding:10px 18px;
+    background:#3b82f6;
+    color:white;
+    border-radius:8px;
+    margin-top:10px;
+    transition:0.3s;
+  }
+
+  .btn:hover{
+    background:#2563eb;
+  }
+
+  footer{
+    text-align:center;
+    padding:20px;
+    background:#020617;
+    margin-top:40px;
+    font-size:0.9rem;
+    opacity:0.8;
+  }
+
+  /* Responsive */
+  @media(max-width:600px){
+    header h1{
+      font-size:1.8rem;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Letter Boxed Puzzle Guide</h1>
+  <p>Learn how to master one of the most addictive word puzzles</p>
+</header>
+
+<div class="container">
+
+  <div class="box">
+    <h2>What is Letter Boxed?</h2>
+    <p>
+      Letter Boxed is a word puzzle where players connect letters around a square box to form words.
+      The goal is to use all letters while following the rule that consecutive letters cannot come from the same side.
+    </p>
+  </div>
+
+  <h2>How to Play</h2>
+  <p>
+    You start with 12 letters placed on the sides of a square. You must form words by connecting letters,
+    and each word must start with the last letter of the previous word.
+  </p>
+
+  <div class="box">
+    <h2>Winning Strategy</h2>
+    <p>
+      The key strategy is to create long chain words that help eliminate multiple letters quickly.
+      Always look for prefixes and suffixes, and avoid wasting moves on short words.
+    </p>
+  </div>
+
+  <h2>Common Mistakes</h2>
+  <p>
+    Beginners often repeat letters from the same side or focus too much on short words.
+    Another mistake is ignoring rare letter combinations that could unlock full solutions.
+  </p>
+
+  <div class="box">
+    <h2>Practice & Improve</h2>
+    <p>
+      The more you play, the better you get at recognizing patterns and word chains.
+      Consistent practice improves speed and accuracy.
+    </p>
+
+    <a class="btn" href="https://letterboxedpuzzle.com/" target="_blank">
+      Play Letter Boxed
+    </a>
+  </div>
+
+  <h2>Final Thoughts</h2>
+  <p>
+    Letter Boxed is not just a game—it’s a brain training puzzle that improves vocabulary and logical thinking.
+    With the right strategy, you can solve it faster and more efficiently every day.
+  </p>
+
+</div>
+
+<footer>
+  © 2026 Letter Boxed Guide | Built for learning & practice
+</footer>
+
+<script>
+  // Simple interaction effect
+  document.querySelectorAll(".box").forEach(box=>{
+    box.addEventListener("mouseenter",()=>{
+      box.style.transform="scale(1.01)";
+      box.style.transition="0.3s";
+    });
+
+    box.addEventListener("mouseleave",()=>{
+      box.style.transform="scale(1)";
+    });
+  });
+</script>
+
+</body>
+</html>
